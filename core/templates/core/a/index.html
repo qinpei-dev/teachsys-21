@@ -1,0 +1,10 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<h1>教学干预与学习效果评价系统</h1>
+<p>录入测验成绩 → 筛选预警学生 → 创建干预任务 → 跟踪执行 → 对比干预前后效果。</p>
+<div class="cards">
+  <a class="card" href="{% url 'core:student_list' %}"><b>{{ student_count }}</b>名学生</a>
+  <a class="card" href="{% url 'core:quiz_list' %}"><b>{{ quiz_count }}</b>次测验</a>
+  <a class="card" href="{% url 'core:intervention_list' %}"><b>{{ intervention_count }}</b>项干预</a>
+</div>
+{% endblock %}

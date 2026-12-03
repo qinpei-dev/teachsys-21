@@ -1,0 +1,27 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<h1>学生管理</h1>
+<form method="get" class="bar">
+  <input name="q" value="{{ q }}" placeholder="学号或姓名">
+  <select name="class_name">
+    <option value="">全部班级</option>
+    {% for c in classes %}<option value="{{ c }}" {% if c == class_name %}selected{% endif %}>{{ c }}</option>{% endfor %}
+  </select>
+  <button>搜索</button>
+  <a class="btn" href="{% url 'core:student_create' %}">新增学生</a>
+</form>
+<table>
+  <tr><th>学号</th><th>姓名</th><th>班级</th><th>操作</th></tr>
+  {% for s in students %}
+  <tr>
+    <td>{{ s.student_no }}</td><td>{{ s.name }}</td><td>{{ s.class_name }}</td>
+    <td class="ops">
+      <a href="{% url 'core:student_edit' s.pk %}">编辑</a>
+      <form method="post" action="{% url 'core:student_delete' s.pk %}">{% csrf_token %}<button class="link">删除</button></form>
+    </td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="4">没有符合条件的学生</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

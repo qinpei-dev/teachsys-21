@@ -1,0 +1,24 @@
+{% load static %}<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}教学干预与学习效果评价系统{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'core/style.css' %}">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="{% url 'core:index' %}">教学干预评价</a>
+  <a href="{% url 'core:student_list' %}">学生</a>
+  <a href="{% url 'core:quiz_list' %}">测验与成绩</a>
+  <a href="{% url 'core:alert_list' %}">预警</a>
+  <a href="{% url 'core:intervention_list' %}">干预任务</a>
+  <a href="{% url 'core:stats_overview' %}">统计</a>
+</header>
+<main>
+  {% for m in messages %}<p class="msg {{ m.tags }}">{{ m }}</p>{% endfor %}
+  {% block content %}{% endblock %}
+</main>
+<footer>Web应用开发综合项目 · 选题21 · 仅使用合成数据</footer>
+</body>
+</html>

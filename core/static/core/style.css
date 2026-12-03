@@ -1,0 +1,22 @@
+body { margin: 0; font: 15px/1.6 "Microsoft YaHei", sans-serif; color: #1f2937; background: #f6f7f9; }
+.nav { display: flex; gap: 18px; align-items: center; padding: 12px 24px; background: #1e3a5f; }
+.nav a { color: #dbe6f3; text-decoration: none; }
+.nav .brand { color: #fff; font-weight: bold; margin-right: 12px; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+footer { text-align: center; color: #9ca3af; font-size: 13px; padding: 24px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 8px 10px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+th { background: #eef2f7; }
+.bar { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+input, select, textarea, button, .btn { font: inherit; padding: 6px 10px; border: 1px solid #cbd5e1; border-radius: 4px; }
+button, .btn { background: #1e3a5f; color: #fff; border-color: #1e3a5f; cursor: pointer; text-decoration: none; }
+button.link { background: none; border: 0; color: #b91c1c; padding: 0; }
+.ops { display: flex; gap: 12px; }
+.ops form { margin: 0; }
+.form p { display: flex; flex-direction: column; max-width: 420px; }
+.errorlist { color: #b91c1c; margin: 2px 0; padding-left: 18px; }
+.msg { padding: 8px 12px; background: #e0f2e9; border-radius: 4px; }
+.msg.error { background: #fde2e2; }
+.cards { display: flex; gap: 16px; flex-wrap: wrap; }
+.card { flex: 1; min-width: 180px; background: #fff; padding: 18px; border-radius: 6px; text-decoration: none; color: inherit; }
+.card b { display: block; font-size: 30px; color: #1e3a5f; }

@@ -1,0 +1,1207 @@
+[
+{
+ "model": "core.student",
+ "pk": 1,
+ "fields": {
+  "student_no": "S2024001",
+  "name": "陈平",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 2,
+ "fields": {
+  "student_no": "S2024002",
+  "name": "朱涛",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 3,
+ "fields": {
+  "student_no": "S2024003",
+  "name": "郭洋",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 4,
+ "fields": {
+  "student_no": "S2024004",
+  "name": "郭强",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 5,
+ "fields": {
+  "student_no": "S2024005",
+  "name": "陈强",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 6,
+ "fields": {
+  "student_no": "S2024006",
+  "name": "何勇",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 7,
+ "fields": {
+  "student_no": "S2024007",
+  "name": "张伟",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 8,
+ "fields": {
+  "student_no": "S2024008",
+  "name": "孙鑫",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 9,
+ "fields": {
+  "student_no": "S2024009",
+  "name": "朱娜",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 10,
+ "fields": {
+  "student_no": "S2024010",
+  "name": "刘勇",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 11,
+ "fields": {
+  "student_no": "S2024011",
+  "name": "黄芳",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 12,
+ "fields": {
+  "student_no": "S2024012",
+  "name": "朱平",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 13,
+ "fields": {
+  "student_no": "S2024013",
+  "name": "高刚",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 14,
+ "fields": {
+  "student_no": "S2024014",
+  "name": "王明",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 15,
+ "fields": {
+  "student_no": "S2024015",
+  "name": "林丽",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 16,
+ "fields": {
+  "student_no": "S2024016",
+  "name": "赵超",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 17,
+ "fields": {
+  "student_no": "S2024017",
+  "name": "张静",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 18,
+ "fields": {
+  "student_no": "S2024018",
+  "name": "李敏",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 19,
+ "fields": {
+  "student_no": "S2024019",
+  "name": "张刚",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 20,
+ "fields": {
+  "student_no": "S2024020",
+  "name": "陈军",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 21,
+ "fields": {
+  "student_no": "S2024021",
+  "name": "徐霞",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 22,
+ "fields": {
+  "student_no": "S2024022",
+  "name": "郭静",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 23,
+ "fields": {
+  "student_no": "S2024023",
+  "name": "陈芳",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 24,
+ "fields": {
+  "student_no": "S2024024",
+  "name": "郭勇",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 25,
+ "fields": {
+  "student_no": "S2024025",
+  "name": "李洋",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 26,
+ "fields": {
+  "student_no": "S2024026",
+  "name": "杨鑫",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 27,
+ "fields": {
+  "student_no": "S2024027",
+  "name": "李敏",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 28,
+ "fields": {
+  "student_no": "S2024028",
+  "name": "林丽",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 29,
+ "fields": {
+  "student_no": "S2024029",
+  "name": "林霞",
+  "class_name": "大数据2班"
+ }
+},
+{
+ "model": "core.student",
+ "pk": 30,
+ "fields": {
+  "student_no": "S2024030",
+  "name": "杨明",
+  "class_name": "大数据1班"
+ }
+},
+{
+ "model": "core.quiz",
+ "pk": 1,
+ "fields": {
+  "title": "第四章前测",
+  "course": "Web应用开发",
+  "phase": "pre",
+  "date": "2026-11-05",
+  "full_score": 100
+ }
+},
+{
+ "model": "core.quiz",
+ "pk": 2,
+ "fields": {
+  "title": "第四章后测",
+  "course": "Web应用开发",
+  "phase": "post",
+  "date": "2026-11-26",
+  "full_score": 100
+ }
+},
+{
+ "model": "core.quiz",
+ "pk": 3,
+ "fields": {
+  "title": "第三章随堂",
+  "course": "Web应用开发",
+  "phase": "normal",
+  "date": "2026-10-29",
+  "full_score": 100
+ }
+},
+{
+ "model": "core.score",
+ "pk": 1,
+ "fields": {
+  "student": 1,
+  "quiz": 3,
+  "value": "90.1"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 2,
+ "fields": {
+  "student": 1,
+  "quiz": 1,
+  "value": "95.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 3,
+ "fields": {
+  "student": 2,
+  "quiz": 3,
+  "value": "61.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 4,
+ "fields": {
+  "student": 2,
+  "quiz": 1,
+  "value": "58.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 5,
+ "fields": {
+  "student": 3,
+  "quiz": 3,
+  "value": "58.6"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 6,
+ "fields": {
+  "student": 3,
+  "quiz": 1,
+  "value": "56.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 7,
+ "fields": {
+  "student": 4,
+  "quiz": 3,
+  "value": "83.6"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 8,
+ "fields": {
+  "student": 4,
+  "quiz": 1,
+  "value": "83.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 9,
+ "fields": {
+  "student": 5,
+  "quiz": 3,
+  "value": "76.6"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 10,
+ "fields": {
+  "student": 5,
+  "quiz": 1,
+  "value": "76.1"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 11,
+ "fields": {
+  "student": 6,
+  "quiz": 3,
+  "value": "42.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 12,
+ "fields": {
+  "student": 6,
+  "quiz": 1,
+  "value": "61.2"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 13,
+ "fields": {
+  "student": 7,
+  "quiz": 3,
+  "value": "53.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 14,
+ "fields": {
+  "student": 7,
+  "quiz": 1,
+  "value": "53.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 15,
+ "fields": {
+  "student": 8,
+  "quiz": 3,
+  "value": "44.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 16,
+ "fields": {
+  "student": 8,
+  "quiz": 1,
+  "value": "47.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 17,
+ "fields": {
+  "student": 9,
+  "quiz": 3,
+  "value": "81.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 18,
+ "fields": {
+  "student": 9,
+  "quiz": 1,
+  "value": "73.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 19,
+ "fields": {
+  "student": 10,
+  "quiz": 3,
+  "value": "48.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 20,
+ "fields": {
+  "student": 10,
+  "quiz": 1,
+  "value": "51.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 21,
+ "fields": {
+  "student": 11,
+  "quiz": 3,
+  "value": "76.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 22,
+ "fields": {
+  "student": 11,
+  "quiz": 1,
+  "value": "73.6"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 23,
+ "fields": {
+  "student": 12,
+  "quiz": 3,
+  "value": "62.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 24,
+ "fields": {
+  "student": 12,
+  "quiz": 1,
+  "value": "51.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 25,
+ "fields": {
+  "student": 13,
+  "quiz": 3,
+  "value": "65.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 26,
+ "fields": {
+  "student": 13,
+  "quiz": 1,
+  "value": "59.2"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 27,
+ "fields": {
+  "student": 14,
+  "quiz": 3,
+  "value": "70.3"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 28,
+ "fields": {
+  "student": 14,
+  "quiz": 1,
+  "value": "67.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 29,
+ "fields": {
+  "student": 15,
+  "quiz": 3,
+  "value": "97.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 30,
+ "fields": {
+  "student": 15,
+  "quiz": 1,
+  "value": "93.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 31,
+ "fields": {
+  "student": 16,
+  "quiz": 3,
+  "value": "66.6"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 32,
+ "fields": {
+  "student": 16,
+  "quiz": 1,
+  "value": "72.3"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 33,
+ "fields": {
+  "student": 17,
+  "quiz": 3,
+  "value": "53.2"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 34,
+ "fields": {
+  "student": 17,
+  "quiz": 1,
+  "value": "61.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 35,
+ "fields": {
+  "student": 18,
+  "quiz": 3,
+  "value": "89.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 36,
+ "fields": {
+  "student": 18,
+  "quiz": 1,
+  "value": "98.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 37,
+ "fields": {
+  "student": 19,
+  "quiz": 3,
+  "value": "44.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 38,
+ "fields": {
+  "student": 19,
+  "quiz": 1,
+  "value": "34.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 39,
+ "fields": {
+  "student": 20,
+  "quiz": 3,
+  "value": "86.2"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 40,
+ "fields": {
+  "student": 20,
+  "quiz": 1,
+  "value": "88.2"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 41,
+ "fields": {
+  "student": 21,
+  "quiz": 3,
+  "value": "77.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 42,
+ "fields": {
+  "student": 21,
+  "quiz": 1,
+  "value": "82.1"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 43,
+ "fields": {
+  "student": 22,
+  "quiz": 3,
+  "value": "65.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 44,
+ "fields": {
+  "student": 22,
+  "quiz": 1,
+  "value": "62.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 45,
+ "fields": {
+  "student": 23,
+  "quiz": 3,
+  "value": "73.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 46,
+ "fields": {
+  "student": 23,
+  "quiz": 1,
+  "value": "75.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 47,
+ "fields": {
+  "student": 24,
+  "quiz": 3,
+  "value": "97.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 48,
+ "fields": {
+  "student": 24,
+  "quiz": 1,
+  "value": "93.0"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 49,
+ "fields": {
+  "student": 25,
+  "quiz": 3,
+  "value": "65.6"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 50,
+ "fields": {
+  "student": 25,
+  "quiz": 1,
+  "value": "72.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 51,
+ "fields": {
+  "student": 26,
+  "quiz": 3,
+  "value": "70.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 52,
+ "fields": {
+  "student": 26,
+  "quiz": 1,
+  "value": "72.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 53,
+ "fields": {
+  "student": 27,
+  "quiz": 3,
+  "value": "74.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 54,
+ "fields": {
+  "student": 27,
+  "quiz": 1,
+  "value": "69.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 55,
+ "fields": {
+  "student": 28,
+  "quiz": 3,
+  "value": "64.3"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 56,
+ "fields": {
+  "student": 28,
+  "quiz": 1,
+  "value": "62.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 57,
+ "fields": {
+  "student": 29,
+  "quiz": 3,
+  "value": "83.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 58,
+ "fields": {
+  "student": 29,
+  "quiz": 1,
+  "value": "81.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 59,
+ "fields": {
+  "student": 30,
+  "quiz": 3,
+  "value": "92.1"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 60,
+ "fields": {
+  "student": 30,
+  "quiz": 1,
+  "value": "100.0"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 61,
+ "fields": {
+  "student": 1,
+  "quiz": 2,
+  "value": "98.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 62,
+ "fields": {
+  "student": 2,
+  "quiz": 2,
+  "value": "62.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 63,
+ "fields": {
+  "student": 3,
+  "quiz": 2,
+  "value": "74.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 64,
+ "fields": {
+  "student": 4,
+  "quiz": 2,
+  "value": "85.0"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 65,
+ "fields": {
+  "student": 5,
+  "quiz": 2,
+  "value": "78.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 66,
+ "fields": {
+  "student": 6,
+  "quiz": 2,
+  "value": "62.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 67,
+ "fields": {
+  "student": 7,
+  "quiz": 2,
+  "value": "69.3"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 68,
+ "fields": {
+  "student": 8,
+  "quiz": 2,
+  "value": "55.5"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 69,
+ "fields": {
+  "student": 9,
+  "quiz": 2,
+  "value": "82.3"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 70,
+ "fields": {
+  "student": 10,
+  "quiz": 2,
+  "value": "57.2"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 71,
+ "fields": {
+  "student": 11,
+  "quiz": 2,
+  "value": "63.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 72,
+ "fields": {
+  "student": 12,
+  "quiz": 2,
+  "value": "63.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 73,
+ "fields": {
+  "student": 13,
+  "quiz": 2,
+  "value": "75.4"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 74,
+ "fields": {
+  "student": 14,
+  "quiz": 2,
+  "value": "76.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 75,
+ "fields": {
+  "student": 15,
+  "quiz": 2,
+  "value": "100.0"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 76,
+ "fields": {
+  "student": 16,
+  "quiz": 2,
+  "value": "82.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 77,
+ "fields": {
+  "student": 17,
+  "quiz": 2,
+  "value": "62.2"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 78,
+ "fields": {
+  "student": 18,
+  "quiz": 2,
+  "value": "100.0"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 79,
+ "fields": {
+  "student": 19,
+  "quiz": 2,
+  "value": "53.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 80,
+ "fields": {
+  "student": 20,
+  "quiz": 2,
+  "value": "92.3"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 81,
+ "fields": {
+  "student": 21,
+  "quiz": 2,
+  "value": "77.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 82,
+ "fields": {
+  "student": 22,
+  "quiz": 2,
+  "value": "56.3"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 83,
+ "fields": {
+  "student": 23,
+  "quiz": 2,
+  "value": "74.9"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 84,
+ "fields": {
+  "student": 24,
+  "quiz": 2,
+  "value": "93.6"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 85,
+ "fields": {
+  "student": 25,
+  "quiz": 2,
+  "value": "62.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 86,
+ "fields": {
+  "student": 26,
+  "quiz": 2,
+  "value": "83.8"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 87,
+ "fields": {
+  "student": 27,
+  "quiz": 2,
+  "value": "75.1"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 88,
+ "fields": {
+  "student": 28,
+  "quiz": 2,
+  "value": "63.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 89,
+ "fields": {
+  "student": 29,
+  "quiz": 2,
+  "value": "86.7"
+ }
+},
+{
+ "model": "core.score",
+ "pk": 90,
+ "fields": {
+  "student": 30,
+  "quiz": 2,
+  "value": "100.0"
+ }
+},
+{
+ "model": "core.intervention",
+ "pk": 1,
+ "fields": {
+  "title": "ORM 查询补充练习",
+  "type": "practice",
+  "pre_quiz": 1,
+  "post_quiz": 2,
+  "note": "前测低于60分的学生完成3套ORM练习",
+  "created_at": "2026-12-03T09:24:58.124Z"
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 1,
+ "fields": {
+  "intervention": 1,
+  "student": 2,
+  "status": "done",
+  "feedback": ""
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 2,
+ "fields": {
+  "intervention": 1,
+  "student": 3,
+  "status": "done",
+  "feedback": ""
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 3,
+ "fields": {
+  "intervention": 1,
+  "student": 7,
+  "status": "done",
+  "feedback": ""
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 4,
+ "fields": {
+  "intervention": 1,
+  "student": 8,
+  "status": "done",
+  "feedback": ""
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 5,
+ "fields": {
+  "intervention": 1,
+  "student": 10,
+  "status": "done",
+  "feedback": ""
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 6,
+ "fields": {
+  "intervention": 1,
+  "student": 12,
+  "status": "done",
+  "feedback": ""
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 7,
+ "fields": {
+  "intervention": 1,
+  "student": 13,
+  "status": "done",
+  "feedback": ""
+ }
+},
+{
+ "model": "core.interventionrecord",
+ "pk": 8,
+ "fields": {
+  "intervention": 1,
+  "student": 19,
+  "status": "doing",
+  "feedback": ""
+ }
+}
+]
