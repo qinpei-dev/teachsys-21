@@ -1,12 +1,12 @@
 # 选题21 开发指南 · D 模块：干预任务与执行记录
 
-> **用法**：把这整份文档（从这一行到最后）原样发给豆包，然后对它说：
-> 「请按这份指南，给出 D 模块所有文件的完整代码，每个文件单独一个代码块并写明路径。」
-> 拿到代码后按「第 7 节 交付步骤」放进项目、自测、提交。
+> **用法**（二选一）：
+> - **有 AI agent**（Claude Code、Codex、Cursor、Trae、通义灵码等能直接改项目文件的）：clone 仓库后对它说「读一下 AGENTS.md，我负责这个模块，按流程做完并开 PR」。它会自己读这份指南。
+> - **只有网页聊天 AI**（豆包、DeepSeek、Kimi 等）：把这整份文档原样发给它，再说「请按这份指南，给出本模块所有文件的完整代码，每个文件单独一个代码块并写明路径」，然后按「第 7 节 交付步骤」放进项目、自测、提交。
 
 ---
 
-## 给 AI 助手的说明（豆包请读）
+## 给 AI 助手的说明
 
 你是我的 Django 编程助手。我在做一个 5 人小组的 Web 课程项目，我负责其中的 **D 模块：干预任务与执行记录**。
 项目骨架、数据模型、路由、公共模板都已经由组长写好，**不能修改**。请你只写下面「我需要的文件」里列出的文件，严格按本文档的模型字段、视图函数名、URL 名称、模板路径来写，不要自己改名字、不要新增模型、不要修改 models.py / urls.py / base.html / settings.py。
@@ -321,10 +321,10 @@ def student_delete(request, pk):
    python manage.py loaddata demo
    git checkout -b feat/d-interventions
    ```
-3. **放代码**：把豆包给的代码粘到对应文件里（只动开头「我需要的文件」里列的那几个）。
+3. **放代码**：用 agent 的话它会直接改好；用聊天 AI 就把它给的代码粘到对应文件里（只动开头「我需要的文件」里列的那几个）。
 4. **自测**：
    - `python manage.py runserver`，浏览器打开 http://127.0.0.1:8000/ ，点导航栏进你的页面，把每个功能都点一遍。
-   - `python manage.py test core`，全部 OK 才算过。报错就把**完整报错信息**发给豆包让它改。
+   - `python manage.py test core`，全部 OK 才算过。报错就把**完整报错信息**发给 AI 让它改。
 5. **提交**：
    ```bash
    git add core/views/d_interventions.py core/forms/d_interventions.py core/templates/core/d/ core/tests/test_d.py
@@ -333,4 +333,4 @@ def student_delete(request, pk):
    ```
    然后在 GitHub 仓库页面点 **Compare & pull request** 开 PR，在群里告诉组长。
 6. **不会用 Git？** 把这几个文件直接打包发给组长也行。
-7. **答辩准备**：你要能讲清楚自己模块的每个视图在做什么、用了哪些 ORM 查询、表单怎么校验，测试用例 T07、T08 是你的。不懂的地方让豆包逐行解释。
+7. **答辩准备**：你要能讲清楚自己模块的每个视图在做什么、用了哪些 ORM 查询、表单怎么校验，测试用例 T07、T08 是你的。不懂的地方让 AI 逐行解释。
