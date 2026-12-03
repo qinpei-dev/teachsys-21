@@ -9,7 +9,7 @@
 
 {% if alert_scores is not None %}
 <div class="cards">
-    <div class="card">测验平均分：<b>{{ avg_score|default:"无数据" }}</b></div>
+    <div class="card">测验平均分：<b>{{ avg_score|floatformat:1 }}</b></div>
     <div class="card">预警人数：<b>{{ alert_count }}</b></div>
 </div>
 

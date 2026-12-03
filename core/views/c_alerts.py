@@ -1,11 +1,6 @@
-"""C 预警筛选（负责人：刘伊言）。
-
-现在每个视图只显示“待实现”页面，保证路由能跑通。
-认领后把下面的 placeholder 换成真正实现，写法参考 views/a_students.py。
-"""
+"""C 预警筛选（负责人：刘伊言）"""
 from django.contrib import messages
 from django.db.models import Avg
-from django.db.models import Q
 from django.shortcuts import render, redirect, get_object_or_404
 from django.views.decorators.http import require_POST
 
@@ -14,7 +9,7 @@ from ..models import Score, Intervention, InterventionRecord
 
 
 def alert_list(request):
-    form = AlertForm(request.GET)
+    form = AlertForm( request.GET or None)
     alert_scores = None
     avg_score = None
     alert_count = 0
