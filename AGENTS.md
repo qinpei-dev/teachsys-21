@@ -17,7 +17,7 @@
 
 ## 硬性规则
 
-- **只改本模块的 4 处**：`core/views/<x>.py`、`core/forms/<x>.py`、`core/templates/core/<x>/`、`core/tests/test_<x>.py`。
+- **只改本模块的 4 处**（外加自己的个人说明）：`core/views/<x>.py`、`core/forms/<x>.py`、`core/templates/core/<x>/`、`core/tests/test_<x>.py`。
 - **不改** `core/models.py`、`core/urls.py`、`core/templates/core/base.html`、`core/static/core/style.css`、`teachsys/settings.py`，也不新增迁移。真觉得要改，停下来告诉用户去群里找组长。
 - 不加新依赖（`requirements.txt` 只有 Django），不用前端框架和图表库。
 - 只用合成数据，不放真实学生信息。
@@ -38,10 +38,11 @@
 5. 自测：`python manage.py test core` 必须全部 OK（包括别人的测试）。再 `python manage.py runserver`，让用户在浏览器里把本模块页面点一遍。
 6. 提交并开 PR：
    ```bash
-   git add <本模块那 4 处>
+   git add <本模块那 4 处> docs/个人说明/
    git commit -m "<字母>: <模块名>"
    git push -u origin <分支>
    gh pr create --fill --body "Closes #<Issue 编号>"   # 没有 gh 就让用户在 GitHub 页面点 Compare & pull request
    ```
    PR 由组长合并，不要自己合并，不要 push 到 main。
-7. 最后用通俗的话给用户讲一遍：每个视图做什么、用了哪些 ORM 查询、表单怎么校验、两条测试测了什么。答辩要他自己讲。
+7. 个人说明：复制 `docs/个人说明/模板.md` 为 `docs/个人说明/<字母>_<姓名>.md`，按实际写好，和代码一起在第 6 步提交（组长用它汇总报告）。
+8. 最后用通俗的话给用户讲一遍：每个视图做什么、用了哪些 ORM 查询、表单怎么校验、两条测试测了什么。答辩要他自己讲。

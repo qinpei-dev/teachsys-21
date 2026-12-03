@@ -323,9 +323,9 @@ def student_delete(request, pk):
 4. **自测**：
    - `python manage.py runserver`，浏览器打开 http://127.0.0.1:8000/ ，点导航栏进你的页面，把每个功能都点一遍。
    - `python manage.py test core`，全部 OK 才算过。报错就把**完整报错信息**发给 AI 让它改。
-5. **提交**：
+5. **写个人说明**：复制 `docs/个人说明/模板.md` 为 `docs/个人说明/<字母>_<姓名>.md`，写清自己做了啥、测试、截图，组长用它汇总报告。然后**提交**：
    ```bash
-   git add core/views/e_stats.py core/forms/e_stats.py core/templates/core/e/ core/tests/test_e.py
+   git add core/views/e_stats.py core/forms/e_stats.py core/templates/core/e/ core/tests/test_e.py docs/个人说明/
    git commit -m "E: 效果评价统计"
    git push -u origin feat/e-stats
    ```
