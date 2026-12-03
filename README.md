@@ -6,6 +6,7 @@ Web应用开发综合项目。分工、模型、路由、测试用例见组内�
 1. 到 [Issues](https://github.com/qinpei-dev/teachsys-21/issues) 里挑一个带 `待认领` 的模块，右侧 Assignees 点 *assign yourself*（先到先得，一人一个）。
 2. clone 仓库，对你的 AI agent（Claude Code / Codex / Cursor / Trae / 豆包工作模式 / Kimi Agent / DeepSeek Harness 等）说：「读一下 AGENTS.md，我负责 X 模块，按流程做完并开 PR」。
 3. 只有网页聊天 AI 的话，把 `docs/开发指南_<模块>.md` 整份发给它，按指南第 7 节操作。
+4. 做完后照 `docs/个人说明/模板.md` 写一份自己的说明（做了啥、测试、截图），跟代码一起提交，组长汇总成报告。
 
 ## 本地运行
 
