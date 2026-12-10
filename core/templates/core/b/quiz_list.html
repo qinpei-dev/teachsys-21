@@ -1,0 +1,32 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<h1>测验与成绩</h1>
+<form method="get" class="bar">
+  <select name="phase">
+    <option value="">全部阶段</option>
+    {% for val, label in phases %}
+      <option value="{{ val }}" {% if val == current_phase %}selected{% endif %}>{{ label }}</option>
+    {% endfor %}
+  </select>
+  <button>筛选</button>
+  <a class="btn" href="{% url 'core:quiz_create' %}">新建测验</a>
+</form>
+<table>
+  <tr><th>名称</th><th>课程</th><th>阶段</th><th>日期</th><th>满分</th><th>已录人数</th><th>操作</th></tr>
+  {% for q in quizzes %}
+  <tr>
+    <td>{{ q.title }}</td>
+    <td>{{ q.course }}</td>
+    <td>{{ q.get_phase_display }}</td>
+    <td>{{ q.date|date:"Y-m-d" }}</td>
+    <td>{{ q.full_score }}</td>
+    <td>{{ q.score_count }}</td>
+    <td class="ops">
+      <a href="{% url 'core:score_entry' q.pk %}">录入成绩</a>
+    </td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="7">暂无测验数据</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}
