@@ -1,0 +1,40 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<h1>干预任务</h1>
+
+<form method="get" class="bar">
+  <select name="type">
+    <option value="">全部类型</option>
+    {% for value, label in types %}
+    <option value="{{ value }}" {% if value == type %}selected{% endif %}>{{ label }}</option>
+    {% endfor %}
+  </select>
+  <button>筛选</button>
+  <a class="btn" href="{% url 'core:intervention_create' %}">新建干预</a>
+</form>
+
+<table>
+  <tr>
+    <th>名称</th>
+    <th>类型</th>
+    <th>前测</th>
+    <th>后测</th>
+    <th>对象人数</th>
+    <th>已完成</th>
+    <th>创建时间</th>
+  </tr>
+  {% for item in interventions %}
+  <tr>
+    <td><a href="{% url 'core:intervention_detail' item.pk %}">{{ item.title }}</a></td>
+    <td>{{ item.get_type_display }}</td>
+    <td>{{ item.pre_quiz.title }}</td>
+    <td>{{ item.post_quiz.title|default:'—' }}</td>
+    <td>{{ item.total }}</td>
+    <td>{{ item.done }}</td>
+    <td>{{ item.created_at|date:'Y-m-d H:i' }}</td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="7">还没有干预任务，点上方「新建干预」创建一个。</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

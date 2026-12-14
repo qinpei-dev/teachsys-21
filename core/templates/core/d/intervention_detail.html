@@ -1,0 +1,62 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<style>
+  .meta { color: #4b5563; }
+  .record-form { display: flex; gap: 6px; align-items: flex-start; }
+  .record-form select { width: 96px; }
+  .record-form textarea { width: 220px; }
+</style>
+
+<h1>{{ intervention.title }}</h1>
+
+<p class="meta">
+  类型：{{ intervention.get_type_display }}　｜　
+  前测：{{ intervention.pre_quiz.title }}　｜　
+  后测：{{ intervention.post_quiz.title|default:'未设置' }}　｜　
+  创建时间：{{ intervention.created_at|date:'Y-m-d H:i' }}
+</p>
+{% if intervention.note %}<p class="meta">说明：{{ intervention.note|linebreaksbr }}</p>{% endif %}
+
+<div class="bar">
+  <a class="btn" href="{% url 'core:intervention_report' intervention.pk %}">查看效果报告</a>
+  <a class="btn" href="{% url 'core:alert_list' %}">从预警名单添加学生</a>
+  <a href="{% url 'core:intervention_list' %}">返回列表</a>
+</div>
+
+<div class="cards">
+  <div class="card">对象人数<b>{{ records|length }}</b></div>
+  <div class="card">已完成<b>{{ done_count }}</b></div>
+</div>
+
+<table>
+  <tr>
+    <th>学号</th>
+    <th>姓名</th>
+    <th>状态</th>
+    <th>反馈</th>
+    <th>操作</th>
+  </tr>
+  {% for record in records %}
+  <tr>
+    <td>{{ record.student.student_no }}</td>
+    <td>{{ record.student.name }}</td>
+    <td>{{ record.get_status_display }}</td>
+    <td>{{ record.feedback|default:'—' }}</td>
+    <td>
+      {% if record.is_final %}
+      <span class="meta">已结束</span>
+      {% else %}
+      <form method="post" action="{% url 'core:record_status' record.pk %}" class="record-form">
+        {% csrf_token %}
+        {{ record.status_form.status }}
+        {{ record.status_form.feedback }}
+        <button>更新</button>
+      </form>
+      {% endif %}
+    </td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="5">这个任务还没有学生，去<a href="{% url 'core:alert_list' %}">预警</a>页面把学生加入任务。</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

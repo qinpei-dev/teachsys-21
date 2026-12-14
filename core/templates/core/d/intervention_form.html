@@ -1,0 +1,13 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<h1>{{ title }}</h1>
+
+<form method="post" class="form">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <div class="ops">
+    <button>保存</button>
+    <a href="{% url 'core:intervention_list' %}">返回列表</a>
+  </div>
+</form>
+{% endblock %}
