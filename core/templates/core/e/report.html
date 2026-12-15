@@ -1,0 +1,101 @@
+{% extends 'core/base.html' %}
+{% block title %}{{ intervention.title }} - 效果报告{% endblock %}
+{% block content %}
+<h1>效果报告：{{ intervention.title }}</h1>
+<p><a href="{% url 'core:intervention_list' %}">← 返回干预列表</a></p>
+
+{% if not has_post %}
+  <p class="msg error">该任务还没有设置后测，无法对比。</p>
+{% else %}
+
+{% if compare_count == 0 %}
+  <p class="msg error">没有同时具有前测和后测成绩的学生，无法对比{% if missing_count %}（{{ missing_count }} 人缺成绩）{% endif %}。</p>
+{% else %}
+
+<div class="cards">
+  <div class="card"><span>前测平均分</span><b>{{ pre_avg }}</b></div>
+  <div class="card"><span>后测平均分</span><b>{{ post_avg }}</b></div>
+  <div class="card"><span>平均提升</span><b style="color:{% if avg_gain >= 0 %}#27ae60{% else %}#e74c3c{% endif %};">{% if avg_gain >= 0 %}+{% endif %}{{ avg_gain }}</b></div>
+  <div class="card"><span>对比人数</span><b>{{ compare_count }}</b></div>
+</div>
+
+<p>提升人数：<strong style="color:#27ae60;">{{ improved_count }}</strong> 人　下降人数：<strong style="color:#e74c3c;">{{ declined_count }}</strong> 人</p>
+
+{% if missing_count > 0 %}
+<p style="color:#7f8c8d;">（{{ missing_count }} 人缺后测成绩，未计入）</p>
+{% endif %}
+
+<h2>分数段分布</h2>
+<style>
+  .dist-table { width: 100%; border-collapse: collapse; }
+  .dist-table th, .dist-table td { padding: 8px 12px; border-bottom: 1px solid #e1e8ed; }
+  .dist-bar { height: 20px; border-radius: 3px; display: inline-block; }
+  .pre-bar { background: #3498db; }
+  .post-bar { background: #2ecc71; }
+  .dist-label { display: inline-block; width: 60px; }
+  .dist-count { display: inline-block; width: 50px; text-align: right; margin-right: 8px; color: #7f8c8d; font-size: 13px; }
+</style>
+<table class="dist-table">
+  <tr><th>分数段</th><th>前测</th><th>后测</th></tr>
+  {% for pre_item in pre_dist %}
+  {% with post_item=post_dist|slice:forloop.counter|last %}
+  <tr>
+    <td>{{ pre_item.0 }}</td>
+    <td>
+      <span class="dist-count">{{ pre_item.1 }}人</span>
+      <div class="dist-bar pre-bar" style="width: {{ pre_item.2 }}%;"></div>
+      <span style="margin-left:6px; color:#7f8c8d; font-size:13px;">{{ pre_item.2 }}%</span>
+    </td>
+    <td>
+      <span class="dist-count">{{ post_item.1 }}人</span>
+      <div class="dist-bar post-bar" style="width: {{ post_item.2 }}%;"></div>
+      <span style="margin-left:6px; color:#7f8c8d; font-size:13px;">{{ post_item.2 }}%</span>
+    </td>
+  </tr>
+  {% endwith %}
+  {% endfor %}
+</table>
+
+<h2>学生明细</h2>
+<table>
+  <tr><th>学号</th><th>姓名</th><th>前测</th><th>后测</th><th>变化</th></tr>
+  {% for row in student_rows %}
+  <tr>
+    <td>{{ row.student.student_no }}</td>
+    <td>{{ row.student.name }}</td>
+    <td>{{ row.pre|default_if_none:"—" }}</td>
+    <td>{{ row.post|default_if_none:"—" }}</td>
+    <td>
+      {% if row.change is not None %}
+        <span style="color:{% if row.change > 0 %}#27ae60{% elif row.change < 0 %}#e74c3c{% else %}#7f8c8d{% endif %};">
+          {% if row.change > 0 %}+{% endif %}{{ row.change }}
+        </span>
+      {% else %}
+        <span style="color:#bdc3c7;">缺成绩</span>
+      {% endif %}
+    </td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="5">暂无学生数据</td></tr>
+  {% endfor %}
+</table>
+
+{% if ref_count > 0 %}
+<h2>参考对照（未参加该干预的学生）</h2>
+<table>
+  <tr><th>人数</th><th>前测平均分</th><th>后测平均分</th></tr>
+  <tr>
+    <td>{{ ref_count }} 人</td>
+    <td>{{ ref_pre_avg }}</td>
+    <td>{{ ref_post_avg }}</td>
+  </tr>
+</table>
+{% endif %}
+
+<p style="margin-top:24px; padding:12px; background:#f8f9fa; color:#7f8c8d; border-radius:4px; font-size:13px;">
+  前后对比反映的是成绩变化，不能直接当作干预的因果效果。
+</p>
+
+{% endif %}{# compare_count > 0 #}
+{% endif %}{# has_post #}
+{% endblock %}
