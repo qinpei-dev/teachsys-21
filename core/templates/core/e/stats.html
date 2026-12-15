@@ -1,0 +1,40 @@
+{% extends 'core/base.html' %}
+{% block title %}统计概览{% endblock %}
+{% block content %}
+<h1>统计概览</h1>
+
+<h2>测验统计</h2>
+<table>
+  <tr>
+    <th>测验名称</th><th>阶段</th><th>录入人数</th>
+    <th>平均分</th><th>最高分</th><th>最低分</th><th>及格率</th>
+  </tr>
+  {% for row in quiz_rows %}
+  <tr>
+    <td>{{ row.quiz.title }}</td>
+    <td>{{ row.quiz.get_phase_display }}</td>
+    <td>{{ row.score_count }}</td>
+    <td>{{ row.avg_score|default_if_none:"—" }}</td>
+    <td>{{ row.max_score|default_if_none:"—" }}</td>
+    <td>{{ row.min_score|default_if_none:"—" }}</td>
+    <td>{% if row.score_count > 0 %}{{ row.pass_rate }}%{% else %}—{% endif %}</td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="7">暂无测验</td></tr>
+  {% endfor %}
+</table>
+
+<h2>干预任务统计</h2>
+<table>
+  <tr><th>干预名称</th><th>对象人数</th><th>完成率</th></tr>
+  {% for row in intervention_rows %}
+  <tr>
+    <td><a href="{% url 'core:intervention_report' row.intervention.pk %}">{{ row.intervention.title }}</a></td>
+    <td>{{ row.record_count }}</td>
+    <td>{{ row.completion_rate }}%</td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="3">暂无干预任务</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}
